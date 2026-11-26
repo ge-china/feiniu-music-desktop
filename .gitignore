@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+backups/
+
+# 本地凭据（不入库）
+server/local-config.json
